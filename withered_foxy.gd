@@ -12,7 +12,7 @@ func _process(delta: float) -> void:
 	jump_timer += delta
 	if jump_timer > 1.0:
 		jump_timer = 0.0
-		if randi_range(1, 2) == 1:
+		if randi_range(1, 10000) == 5000:
 			do_jumpscare()
 
 func do_jumpscare():
