@@ -1,8 +1,8 @@
 @tool
 extends EditorPlugin
 
-const jump_scream_stream: AudioStream = preload("res://addons/withered_foxy/xscream.ogg")
-const jump_frames: SpriteFrames = preload("res://addons/withered_foxy/jumpscare.res")
+const jump_scream_stream: AudioStream = preload("uid://deyxhxnenafnt")
+const jump_frames: SpriteFrames = preload("uid://d1d2lvbusxnwt")
 
 var jump_timer: float = 0.0
 var jump_sprite: AnimatedSprite2D
